@@ -1,0 +1,43 @@
+{
+  "sinks": [
+    {
+      "name": "rest-mock",
+      "type": "REST",
+      "target": "mock://rest",
+      "queueCapacity": 1000,
+      "qpsLimit": 500,
+      "maxRetries": 3,
+      "baseBackoffMillis": 50
+    },
+    {
+      "name": "grpc-mock",
+      "type": "GRPC",
+      "target": "mock://grpc",
+      "queueCapacity": 1000,
+      "qpsLimit": 500,
+      "maxRetries": 3,
+      "baseBackoffMillis": 50
+    },
+    {
+      "name": "mq-mock",
+      "type": "MESSAGE_QUEUE",
+      "target": "mock://mq",
+      "queueCapacity": 1000,
+      "qpsLimit": 500,
+      "maxRetries": 3,
+      "baseBackoffMillis": 50
+    },
+    {
+      "name": "wide-mock",
+      "type": "WIDE_COLUMN_DB",
+      "target": "mock://wide",
+      "queueCapacity": 1000,
+      "qpsLimit": 500,
+      "maxRetries": 3,
+      "baseBackoffMillis": 50
+    }
+  ],
+  "metricsIntervalSeconds": 5,
+  "dlqPath": "dlq.log",
+  "ingestionParallelism": 1
+}

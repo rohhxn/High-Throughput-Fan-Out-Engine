@@ -1,0 +1,2 @@
+User prompt: "PROJECT 2 — High-Throughput Fan-Out Engine ..." (full specification with requirements, constraints, and deliverables).
+Assistant follow-up: Clarified language (Java 21), library allowance (lightweight libs), sink target expectation (simulated/in-memory).
